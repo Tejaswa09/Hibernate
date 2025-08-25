@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a9d9dc29-fcd0-46fc-b200-f50979d04d59" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../chat-system/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/ChatRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/ChatRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/entity/ChatEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/entity/ChatEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/repo/ChatRepo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/repo/ChatRepo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/repo/impl/ChatRepoImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/repo/impl/ChatRepoImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/service/ChatService.java" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/service/ChatService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/service/impl/ChatServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/src/main/java/com/xworkz/chatapp/service/impl/ChatServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chat-system/src/main/resources/META-INF/persistence.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../chat-system/src/main/resources/META-INF/persistence.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../library/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../library/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/LibraryRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/LibraryRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/entity/LibraryEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/entity/LibraryEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/repo/LibraryRepo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/repo/LibraryRepo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/repo/impl/LibraryRepoImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/repo/impl/LibraryRepoImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/service/LibraryService.java" beforeDir="false" afterPath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/service/LibraryService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/service/impl/LibraryServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../library/src/main/java/com/xworkz/library/service/impl/LibraryServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/main/java/OverLapping.java" beforeDir="false" afterPath="$PROJECT_DIR$/../untitled/src/main/java/OverLapping.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Tejaswa09"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Tejaswa09/Hibernate.git",
+    "accountId": "9f4f43e7-baee-4f47-93d6-8a8a2eb328d9"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="31ceKUXt4NgDEUbQS8XNTLBWPP4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "JPA",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a9d9dc29-fcd0-46fc-b200-f50979d04d59" name="Changes" comment="" />
+      <created>1755827727287</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755827727287</updated>
+    </task>
+    <servers />
+  </component>
+</project>
